@@ -27,14 +27,14 @@ ggomnbd_nocov_PAlive(r, alpha_0, b, s, beta_0, vX, vT_x, vT_cal)
 \item{r}{shape parameter of the Gamma distribution of the purchase process.
 The smaller r, the stronger the heterogeneity of the purchase process.}
 
-\item{alpha_0}{scale parameter of the Gamma distribution of the purchase process.}
+\item{alpha_0}{rate parameter of the Gamma distribution of the purchase process.}
 
 \item{b}{scale parameter of the Gompertz distribution (constant across customers)}
 
 \item{s}{shape parameter of the Gamma distribution for the lifetime process
 The smaller s, the stronger the heterogeneity of customer lifetimes.}
 
-\item{beta_0}{scale parameter for the Gamma distribution for the lifetime process}
+\item{beta_0}{rate parameter for the Gamma distribution for the lifetime process}
 
 \item{vX}{Frequency vector of length n counting the numbers of purchases.}
 
