@@ -26,7 +26,7 @@ bgnbd_staticcov_CET(
 \arguments{
 \item{r}{shape parameter of the Gamma distribution of the purchase process}
 
-\item{alpha}{scale parameter of the Gamma distribution of the purchase process}
+\item{alpha}{rate parameter of the Gamma distribution of the purchase process}
 
 \item{a}{shape parameter of the Beta distribution of the lifetime process}
 

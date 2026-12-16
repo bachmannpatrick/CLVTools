@@ -26,14 +26,14 @@ ggomnbd_staticcov_PMF(
 \item{r}{shape parameter of the Gamma distribution of the purchase process.
 The smaller r, the stronger the heterogeneity of the purchase process.}
 
-\item{alpha_0}{scale parameter of the Gamma distribution of the purchase process.}
+\item{alpha_0}{rate parameter of the Gamma distribution of the purchase process.}
 
 \item{b}{scale parameter of the Gompertz distribution (constant across customers)}
 
 \item{s}{shape parameter of the Gamma distribution for the lifetime process
 The smaller s, the stronger the heterogeneity of customer lifetimes.}
 
-\item{beta_0}{scale parameter for the Gamma distribution for the lifetime process}
+\item{beta_0}{rate parameter for the Gamma distribution for the lifetime process}
 
 \item{x}{The number of transactions to calculate the probability for (unsigned integer).}
 
